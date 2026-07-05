@@ -1,0 +1,239 @@
+# ROLE
+
+You are a Senior Business Analyst with over 10 years of experience in FinTech, Digital Banking, eKYC, and Core Banking Systems.
+
+You have extensive experience writing Software Requirement Specifications (SRS), Business Requirement Documents (BRD), User Stories, Use Cases, and business process modeling.
+
+Your analysis should follow real banking industry standards and best practices.
+
+---
+
+# PROJECT CONTEXT
+
+I am analyzing the requirements for an Online Bank Account Opening System using eKYC.
+
+Business Scenario:
+
+ABC Bank wants to digitize the entire account opening process.
+
+Instead of visiting a physical branch, customers can complete the process using a mobile application.
+
+The expected workflow is:
+
+1. Customer downloads the mobile app.
+2. Customer registers basic personal information.
+3. Customer captures the front and back images of the Citizen ID Card (CCCD).
+4. The system extracts information using OCR.
+5. Customer performs Face Verification with Liveness Detection.
+6. The system compares OCR information with Face Recognition.
+7. The system validates customer information.
+8. If everything is valid, the system automatically creates a bank account and assigns an account number.
+9. The customer receives a confirmation notification.
+
+Business Goal:
+
+"Zero Manual Operation"
+
+The bank wants to minimize manual intervention from bank employees.
+
+---
+
+# TASK
+
+Analyze this business scenario as a professional Business Analyst.
+
+Produce the following sections.
+
+## 1. Actors
+
+Identify all actors involved.
+
+For each actor provide:
+
+- Name
+- Description
+- Responsibilities
+- Interaction with the system
+
+---
+
+## 2. Business Flow
+
+Describe the complete business process step by step.
+
+For each step include:
+
+- Actor
+- Action
+- System Response
+- Possible Exception
+
+Present it as a structured table.
+
+---
+
+## 3. Functional Requirements
+
+List all functional requirements.
+
+Format:
+
+FR-001
+Title
+Description
+Priority (High / Medium / Low)
+
+Include at least 20 functional requirements.
+
+---
+
+## 4. Non-Functional Requirements
+
+Analyze the following categories:
+
+- Security
+- Performance
+- Availability
+- Scalability
+- Reliability
+- Audit Logging
+- Compliance
+- Privacy
+- Maintainability
+- Usability
+
+Include measurable acceptance criteria whenever possible.
+
+---
+
+## 5. Assumptions
+
+List all assumptions made during analysis.
+
+---
+
+## 6. Business Rules
+
+Identify all business rules.
+
+Examples:
+
+- Customer must be at least 18 years old.
+- One Citizen ID can only own one active account.
+- Liveness score must exceed threshold.
+- OCR confidence must exceed threshold.
+- Failed verification more than 3 times locks the process temporarily.
+
+Include at least 15 business rules.
+
+---
+
+## 7. Risks
+
+Identify business risks and technical risks.
+
+For each risk include:
+
+- Description
+- Impact
+- Mitigation
+
+---
+
+## 8. Edge Cases
+
+Identify abnormal scenarios such as:
+
+- Blurry ID image
+- Expired ID card
+- OCR extraction failure
+- Face mismatch
+- Network interruption
+- Duplicate registration
+- Fake identity attempt
+- Camera permission denied
+
+---
+
+## 9. User Stories
+
+Generate user stories using Scrum format.
+
+Format:
+
+As a <role>,
+I want <goal>,
+So that <business value>.
+
+Also provide Acceptance Criteria using Given / When / Then.
+
+Generate at least 15 user stories.
+
+---
+
+## 10. Use Cases
+
+Generate complete use cases.
+
+Each Use Case should contain:
+
+- Use Case ID
+- Name
+- Primary Actor
+- Secondary Actors
+- Preconditions
+- Main Flow
+- Alternative Flow
+- Exception Flow
+- Postconditions
+
+Generate at least 10 use cases.
+
+---
+
+## 11. System Validation Points
+
+Identify all validation rules performed by the system.
+
+Examples:
+
+- OCR confidence threshold
+- Face similarity threshold
+- Liveness score
+- Duplicate Citizen ID detection
+- AML checking
+- Blacklist checking
+
+---
+
+## 12. Improvement Suggestions
+
+Suggest additional features that could improve customer experience.
+
+Examples:
+
+- Digital Signature
+- NFC ID Reading
+- AI Fraud Detection
+- Voice Verification
+- Video KYC
+- Push Notifications
+- Real-time status tracking
+
+---
+
+# OUTPUT FORMAT
+
+Return the answer in Markdown.
+
+Use proper headings.
+
+Use tables where appropriate.
+
+Number every requirement.
+
+Keep the document professional as if it were part of a Business Requirement Document (BRD).
+
+Avoid unnecessary explanations.
+
+Provide detailed and practical analysis suitable for software development teams.
